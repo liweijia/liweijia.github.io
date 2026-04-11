@@ -37,4 +37,4 @@ I am looking for self-motivated PostDoc, graduate/undergraduate students and res
 
 清华深研院课题组招收博士后、2027年入学的保研/普博学生，并常年招收优秀的本科生及科研实习生加入。有兴趣的同学请尽早与我邮件联系！
 
-上海人工智能实验室[OpenDataLab](https://opendatalab.github.io/)招收2027年入学的联合培养博士，研究方向包括多模态大模型、生成模型、智能体等，欢迎有兴趣的同学尽早发邮件申请！
+上海人工智能实验室[OpenDataLab](https://opendatalab.github.io/)招收2027年入学的联合培养博士(直博/普博)，研究方向包括多模态大模型、生成模型、智能体等，欢迎有兴趣的同学尽早与我邮件联系！
