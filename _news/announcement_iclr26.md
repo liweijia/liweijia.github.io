@@ -1,7 +1,7 @@
 ---
 layout: post
-date: 2026-1-26 07:59:00-0400
+date: 2026-5-1 07:59:00-0400
 inline: true
 ---
 
-[Earth-Agent](https://opendatalab.github.io/Earth-Agent/) and [UrbanFeel](https://arxiv.org/abs/2509.22228) are accepted by [ICLR 2026](https://iclr.cc/)!
+[OmniAID](https://arxiv.org/abs/2511.08423) is accepted by [ICML 2026](https://icml.cc/)!
