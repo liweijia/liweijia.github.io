@@ -35,6 +35,6 @@ My research interests include computer vision, deep learning, and their applicat
 I am looking for self-motivated PostDoc, graduate/undergraduate students and research interns. We have close research collaboration with [Shanghai AI Lab](https://www.shlab.org.cn/). Please feel free to contact me if you are interested! 
 
 
-清华深研院课题组招收博士后、2027年入学的保研/普博学生，并常年招收优秀的本科生及科研实习生加入。有兴趣的同学请尽早与我邮件联系！
+清华深研院课题组招收博士后、2027年入学的保研/考研/港澳台/国际学生，并常年招收优秀的科研实习生加入。有兴趣的同学请尽早与我邮件联系！
 
-上海人工智能实验室[OpenDataLab](https://opendatalab.github.io/)招收2027年入学的联合培养博士(直博/普博)，研究方向包括多模态大模型、生成模型、智能体等，欢迎有兴趣的同学尽早与我邮件联系！
+2027届计算机技术专业硕士仍有推免名额，有意向且已申请该项目的同学请尽早与我邮件联系。
