@@ -7,7 +7,11 @@ nav: true
 
 
 - **Students at Tsinghua University**：
-    [Yuan Liu](https://openreview.net/profile?id=%7EYuan_Liu23)(PhD, 2027-), [Ruijie Fan](https://fanrj3.github.io/)(PhD, 2027-)
+
+    PhD students: [Yuan Liu](https://openreview.net/profile?id=%7EYuan_Liu23) (2027-), [Ruijie Fan](https://fanrj3.github.io/) (2027-, with Pengcheng Lab)
+
+    Master students: Haojing Chen (2027-), Zijun Zhou (2027-), Yingqiao Wang (2027-), Tonghan Wang (2026-)
+
 
 - **Students at Sun Yat-sen University**：
 
